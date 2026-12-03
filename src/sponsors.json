@@ -210,13 +210,14 @@
             ]
         },
         {
-            "id": "gh:borisdelev",
+            "id": "oc:borisdelev",
             "name": "Boris Delev",
-            "url": "https://github.com/borisdelev",
-            "logo": "https://avatars.githubusercontent.com/u/4441663?u=be604c39153e26326f2123c6e1bfe880d5ec0947&v=4",
+            "url": "https://bd.fyi",
+            "logo": "https://images.opencollective.com/borisdelev/7630f7b/avatar.png",
             "group": "supporter",
             "kind": "financial",
             "source": [
+                "opencollective",
                 "github"
             ]
         },
