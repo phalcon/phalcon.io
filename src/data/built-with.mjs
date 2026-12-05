@@ -18,7 +18,7 @@
 export const BUILT_WITH_TAGS = {
     type: [
         'Analytics', 'Blog', 'CMS', 'Developer tool', 'E-commerce', 'Education', 'Entertainment', 'Forum',
-        'Marketing', 'Media', 'News', 'Productivity', 'SaaS', 'Social network', 'Travel',
+        'Marketing', 'Media', 'News', 'Productivity', 'Real estate', 'SaaS', 'Social network', 'Travel',
     ],
     phalcon: [
         'ACL', 'Assets', 'Cache', 'CLI', 'Events', 'Forms', 'Incubator', 'Micro', 'Multi module', 'ORM',
@@ -32,6 +32,17 @@ export const BUILT_WITH_TAGS = {
 
 /** @type {BuiltWith[]} */
 export const BUILT_WITH = [
+    {
+        slug: 'bazadomu',
+        name: 'BazaDomu',
+        href: 'https://bazadomu.com',
+        description: 'A free multilingual search engine for over 100,000 property listings in Czechia, Slovakia and Poland. It translates the listings themselves, not only the interface, into five languages, and saved searches notify by email and Telegram.',
+        tags: ['Real estate', 'ACL', 'Cache', 'CLI', 'Multi module', 'ORM', 'Volt', 'Bootstrap', 'MySQL', 'React'],
+        source: null,
+        author: 'Artur Kyryliuk',
+        authorHref: 'https://github.com/elcreator',
+        alt: 'BazaDomu: listings in Czechia on the map',
+    },
     {
         slug: 'wuwei-lite',
         name: 'WuWei Lite',
