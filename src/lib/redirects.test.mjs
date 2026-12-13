@@ -9,10 +9,11 @@ const rules = parseRedirects(readFileSync(new URL('../../public/_redirects', imp
 
 /* The short links of the old site. Every one must stay (spec, Open Item 2). */
 const SHORT_LINKS = [
-    'api', 'bitchute', 'blog', 'brighteon', 'builtwith', 'devto', 'devtools', 'discord', 'discussions', 'docs',
-    'donate', 'f', 'facebook', 'fb', 'forum', 'fund', 'funding', 'gab', 'github', 'github-docs', 'incubator', 'lbry',
-    'license', 'linkedin', 'mewe', 'oldreleases', 'reddit', 'so', 'status', 'store', 'support_us', 't', 'team/andres',
-    'team/nikos', 'team/ruud', 'team/serghei', 'telegram', 'tutorial', 'twitter', 'youtube', 'yt',
+    'api', 'bitchute', 'blog', 'brighteon', 'builtwith', 'crest', 'devto', 'devtools', 'discord', 'discussions',
+    'docs', 'donate', 'f', 'facebook', 'fb', 'forum', 'fund', 'funding', 'gab', 'github', 'github-docs', 'incubator',
+    'lbry', 'license', 'linkedin', 'mewe', 'migrations', 'oldreleases', 'quill', 'reddit', 'so', 'status', 'store',
+    'support_us', 't', 'talon', 'team/andres', 'team/anton', 'team/nikos', 'telegram', 'tutorial', 'twitter',
+    'youtube', 'yt',
 ];
 
 /** Follows redirects from `path`, at most `hops` times. Returns the last path. */
