@@ -210,6 +210,11 @@
         "url": "https://github.com/wenchen"
     },
     {
+        "avatar": "https://avatars.githubusercontent.com/u/102259475?v=4",
+        "login": "Anthony14FR",
+        "url": "https://github.com/Anthony14FR"
+    },
+    {
         "avatar": "https://avatars.githubusercontent.com/u/101252188?v=4",
         "login": "crnjakovic",
         "url": "https://github.com/crnjakovic"
@@ -293,10 +298,5 @@
         "avatar": "https://avatars.githubusercontent.com/u/55490546?v=4",
         "login": "ALameLlama",
         "url": "https://github.com/ALameLlama"
-    },
-    {
-        "avatar": "https://avatars.githubusercontent.com/u/1229385?v=4",
-        "login": "jerejones",
-        "url": "https://github.com/jerejones"
     }
 ]

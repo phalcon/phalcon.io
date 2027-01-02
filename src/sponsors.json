@@ -45,6 +45,17 @@
             ]
         },
         {
+            "id": "gh:arhell",
+            "name": "Ihor Sychevskyi",
+            "url": "https://github.com/Arhell",
+            "logo": "https://avatars.githubusercontent.com/u/26163841?u=9224651dce830d4a96952d8df08db1041ff71d3a&v=4",
+            "group": "backer",
+            "kind": "financial",
+            "source": [
+                "github"
+            ]
+        },
+        {
             "id": "gh:iogates",
             "name": "ioGates",
             "url": "https://github.com/iogates",
